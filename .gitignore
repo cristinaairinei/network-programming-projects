@@ -1,0 +1,10 @@
+.DS_Store
+.idea/
+.gradle/
+build/
+out/
+*.class
+__pycache__/
+*.pyc
+.venv/
+.env
